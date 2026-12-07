@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.1"
+  version: "1.3.2"
 
 package:
   name: molsym
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/molsym/molsym-${{ version }}.tar.gz
-  sha256: b844423eeb1728101251885b8936da1cdbcbb6eb9c774ac6d282607aa60022df
+  sha256: e7b8f4a64daba3017da0cde78d4116a2618fbf9e6071f50173cf0d94e66347cd
 
 build:
   number: 0
